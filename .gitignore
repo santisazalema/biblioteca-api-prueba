@@ -1,0 +1,17 @@
+# Entornos virtuales
+venv/
+.venv/
+
+# Archivos de Python
+__pycache__/
+*.pyc
+
+# Dependencias
+build/
+dist/
+
+# Variables de entorno
+.env
+
+# Pruebas
+.pytest_cache/
