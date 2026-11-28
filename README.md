@@ -16,7 +16,7 @@ API REST para gestionar una colección de libros, desarrollada con **FastAPI**, 
 ## Instalación y Ejecución (Docker)
 
 1. Clonar el repositorio:
-   `git clone [https://github.com/santisazalema/biblioteca-api-prueba.git](https://github.com/santisazalema/biblioteca-api-prueba.git)`
+   `git clone https://github.com/santisazalema/biblioteca-api-prueba.git`
    `cd biblioteca-api-prueba`
 
 2. Configurar variables de entorno:
